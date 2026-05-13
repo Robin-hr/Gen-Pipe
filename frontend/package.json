@@ -1,0 +1,12 @@
+{
+  "name": "pipegen-frontend",
+  "version": "1.0.0",
+  "description": "PipeGen AI Frontend",
+  "scripts": {
+    "dev": "npx serve public -p 5173",
+    "start": "npx serve public -p 5173"
+  },
+  "devDependencies": {
+    "serve": "^14.2.3"
+  }
+}
